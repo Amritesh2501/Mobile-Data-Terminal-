@@ -1,0 +1,52 @@
+const INITIAL_PROFILES = [
+    {
+        id: '1128', cid: 1128, name: 'Pranjal Desai', dob: '1999-10-14', image: 'https://placehold.co/100x120/1f2937/d1d5db?text=PD',
+        nationality: 'San Andreas', phone: '555-0101', address: '123 Vinewood Blvd',
+        tags: ['Civilian'], notes: 'No prior record. Works at Digital Den.',
+        licenses: { driver: true, bike: true, truck: false, pilot: false, weapon: false, hunting: false, fishing: true, bar: false },
+        vehicles: [{ model: 'Sultan RS', plate: 'PD-123' }], properties: ['Apt 4, Alta St']
+    },
+    {
+        id: '1116', cid: 1116, name: 'Sam Foster', dob: '2004-09-05', image: 'https://placehold.co/100x120/1f2937/d1d5db?text=SF',
+        nationality: 'Liberty City', phone: '555-0102', address: '456 Grove St',
+        tags: ['Suspect', 'Flight Risk'], notes: 'Suspected involvement in local street races.',
+        licenses: { driver: true, bike: true, truck: false, pilot: false, weapon: false, hunting: false, fishing: false, bar: false },
+        vehicles: [{ model: 'Futo', plate: 'DRIFT' }], properties: []
+    },
+    {
+        id: '1571', cid: 1571, name: 'Abbas Ali', dob: '2005-07-20', image: 'https://placehold.co/100x120/1f2937/d1d5db?text=AA',
+        nationality: 'San Andreas', phone: '555-0103', address: '789 Sandy Shores',
+        tags: ['Warrant'], notes: 'Active warrant for unpaid citations.',
+        licenses: { driver: true, bike: false, truck: true, pilot: false, weapon: true, hunting: true, fishing: false, bar: false },
+        vehicles: [{ model: 'Sandking XL', plate: 'BEAST' }], properties: ['Trailer #4, Sandy Shores']
+    },
+    { id: '4932', cid: 4932, name: 'Kelvin Willson', dob: '1948-01-18', image: 'https://placehold.co/100x120/1f2937/d1d5db?text=KW' },
+    { id: '1190', cid: 1190, name: 'Nolan Jones', dob: '2006-12-05', image: 'https://placehold.co/100x120/1f2937/d1d5db?text=NJ' },
+    { id: '1155', cid: 1155, name: 'Henry Clark', dob: '1994-01-25', image: 'https://placehold.co/100x120/1f2937/d1d5db?text=HC' },
+    { id: '1120', cid: 1120, name: 'Ben Maurya', dob: '1996-08-17', image: 'https://placehold.co/100x120/1f2937/d1d5db?text=BM' },
+    { id: '1579', cid: 1579, name: 'Carl Johnson', dob: '2004-12-07', image: 'https://placehold.co/100x120/1f2937/d1d5db?text=CJ' },
+    { id: '3025', cid: 3025, name: 'Johan Liebert', dob: '1999-06-16', image: 'https://placehold.co/100x120/1f2937/d1d5db?text=JL', nationality: 'San Andreas', phone: '555-0200', address: 'Unknown', tags: ['Suspect', 'Dangerous'], notes: 'Linked to multiple disappearances.' },
+    { id: '1246', cid: 1246, name: 'Ricky Shawn', dob: '1998-07-05', image: 'https://placehold.co/100x120/1f2937/d1d5db?text=RS', nationality: 'San Andreas', phone: '555-0201', address: 'Trailer Park' },
+    { id: '5001', cid: 5001, name: 'Elena Fisher', dob: '1990-03-21', image: 'https://placehold.co/100x120/1f2937/d1d5db?text=EF', nationality: 'San Andreas', phone: '555-0301', address: 'Vinewood Hills', tags: ['Reporter'], notes: 'Investigative Journalist.' },
+    { id: '5002', cid: 5002, name: 'Nathan Drake', dob: '1985-08-10', image: 'https://placehold.co/100x120/1f2937/d1d5db?text=ND', nationality: 'San Andreas', phone: '555-0302', address: 'Unknown', tags: ['Civilian'], notes: 'Treasure hunter. Clean record.' },
+    { id: '5003', cid: 5003, name: 'Lara Croft', dob: '1992-02-14', image: 'https://placehold.co/100x120/1f2937/d1d5db?text=LC', nationality: 'United Kingdom', phone: '555-0303', address: 'Croft Manor', tags: ['Rich', 'Civilian'] },
+    { id: '5004', cid: 5004, name: 'Arthur Morgan', dob: '1978-05-15', image: 'https://placehold.co/100x120/1f2937/d1d5db?text=AM', nationality: 'San Andreas', phone: '555-0304', address: 'Sandy Shores', tags: ['Suspect'], notes: 'Old school outlaw type.' },
+    { id: '5005', cid: 5005, name: 'Dutch Manual', dob: '1975-01-01', image: 'https://placehold.co/100x120/1f2937/d1d5db?text=DM', nationality: 'San Andreas', phone: '555-0305', address: 'Unknown', tags: ['Wanted', 'Gang Leader'], notes: 'Leader of a rural gang.' },
+    { id: '5006', cid: 5006, name: 'John Marston', dob: '1980-09-20', image: 'https://placehold.co/100x120/1f2937/d1d5db?text=JM', nationality: 'San Andreas', phone: '555-0306', address: 'Beechers Hope', tags: ['Civilian', 'Ex-Con'], notes: 'Trying to live a straight life.' },
+    { id: '5007', cid: 5007, name: 'Sadhana Jones', dob: '1995-12-12', image: 'https://placehold.co/100x120/1f2937/d1d5db?text=SJ', nationality: 'San Andreas', phone: '555-0307', address: 'Downtown', tags: ['Lawyer'], notes: 'Defense attorney.' },
+    { id: '5008', cid: 5008, name: 'Saul Goodman', dob: '1970-11-12', image: 'https://placehold.co/100x120/1f2937/d1d5db?text=SG', nationality: 'San Andreas', phone: '555-CALL', address: 'Strip Mall Office', tags: ['Lawyer', 'Shady'], notes: 'Slippin Jimmy.' },
+    { id: '5009', cid: 5009, name: 'Walter White', dob: '1965-09-07', image: 'https://placehold.co/100x120/1f2937/d1d5db?text=WW', nationality: 'San Andreas', phone: '555-0309', address: 'Suburbs', tags: ['Suspect', 'Chemist'], notes: 'High school teacher.' },
+    { id: '5010', cid: 5010, name: 'Jesse Pinkman', dob: '1990-04-15', image: 'https://placehold.co/100x120/1f2937/d1d5db?text=JP', nationality: 'San Andreas', phone: '555-0310', address: 'Suburbs', tags: ['Suspect'], notes: 'Associate of WW.' },
+    { id: '5011', cid: 5011, name: 'Gus Fring', dob: '1960-01-20', image: 'https://placehold.co/100x120/1f2937/d1d5db?text=GF', nationality: 'Chile', phone: '555-0311', address: 'Los Pollos Hermanos', tags: ['Business Owner'], notes: 'Respectable businessman.' },
+    { id: '5012', cid: 5012, name: 'Mike Ehrmantraut', dob: '1955-02-10', image: 'https://placehold.co/100x120/1f2937/d1d5db?text=ME', nationality: 'San Andreas', phone: '555-0312', address: 'Unknown', tags: ['Security'], notes: 'Private investigator.' },
+    { id: '5013', cid: 5013, name: 'Tony Montana', dob: '1950-05-05', image: 'https://placehold.co/100x120/1f2937/d1d5db?text=TM', nationality: 'Cuba', phone: '555-0313', address: 'Mansion', tags: ['Kingpin', 'Wanted'], notes: 'Say hello to my little friend.' },
+    { id: '5014', cid: 5014, name: 'Vito Scaletta', dob: '1925-05-02', image: 'https://placehold.co/100x120/1f2937/d1d5db?text=VS', nationality: 'Italy', phone: '555-0314', address: 'Empire Bay', tags: ['Mobster'], notes: 'Old school.' },
+    { id: '5015', cid: 5015, name: 'Joe Barbaro', dob: '1924-11-23', image: 'https://placehold.co/100x120/1f2937/d1d5db?text=JB', nationality: 'Italy', phone: '555-0315', address: 'Empire Bay', tags: ['Mobster'], notes: 'Vito\'s friend.' },
+    { id: '5016', cid: 5016, name: 'Tommy Vercetti', dob: '1951-10-10', image: 'https://placehold.co/100x120/1f2937/d1d5db?text=TV', nationality: 'San Andreas', phone: '555-0316', address: 'Vice City', tags: ['Mobster'], notes: 'Harwood Butcher.' },
+    { id: '5017', cid: 5017, name: 'Niko Bellic', dob: '1978-02-20', image: 'https://placehold.co/100x120/1f2937/d1d5db?text=NB', nationality: 'Serbia', phone: '555-0317', address: 'Broker', tags: ['Suspect'], notes: 'War veteran.' },
+    { id: '5018', cid: 5018, name: 'Roman Bellic', dob: '1977-08-15', image: 'https://placehold.co/100x120/1f2937/d1d5db?text=RB', nationality: 'Serbia', phone: '555-0318', address: 'Broker', tags: ['Civilian'], notes: 'Runs a taxi service. Likes bowling.' },
+    // MOCK DATA ADDED AS REQUESTED
+    { id: 'CID-54321', name: 'Mitch Johnson', dob: '1985-04-12', address: '456 Elm St, Anytown', status: 'Active Warrant', affiliations: ['Grave Diggers Gang'], notes: 'Known for theft and aggravated assault. Approach with caution.' },
+    { id: 'CID-98765', name: 'Maya Chen', dob: '1992-11-30', address: '789 Pine Ave, Anytown', status: 'Clear', affiliations: [], notes: 'Contact for witness information on RPT-2024-002.' },
+    { id: 'CID-10112', name: 'Jane Doe', dob: '2009-07-01', address: '101 Oak St, Anytown', status: 'Missing', affiliations: [], notes: 'Subject of RPT-2024-003. Last sighting 10/26 14:00.' },
+];
